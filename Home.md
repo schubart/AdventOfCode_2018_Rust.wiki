@@ -13,7 +13,7 @@
 | [7](https://adventofcode.com/2018/day/7) | The Sum of Its Parts | :white_check_mark: :white_check_mark: |
 | [8](https://adventofcode.com/2018/day/8) | Memory Maneuver | :heavy_check_mark: :heavy_check_mark: |
 | [9](https://adventofcode.com/2018/day/9) | Marble Mania | |
-| [10](https://adventofcode.com/2018/day/10) | The Stars Align | [1](https://adventofcode.com/2018/day/1) :white_check_mark: |
+| [10](https://adventofcode.com/2018/day/10) | The Stars Align | :white_check_mark: :white_check_mark: |
 | [11](https://adventofcode.com/2018/day/11) | | |
 | [12](https://adventofcode.com/2018/day/12) | | |
 | [13](https://adventofcode.com/2018/day/13) | | |

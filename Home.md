@@ -17,7 +17,7 @@ Welcome to the AdventOfCode_2018_Rust wiki!
 | 13 | | |
 | 14 | | |
 | 15 | | |
-| 16 | | |
+| 16 | Chronal Classification | :white_check_mark: :white_check_mark: |
 | 17 | | |
 | 18 | | |
 | 19 | | |
